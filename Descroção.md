@@ -3,7 +3,9 @@
 *(pendente)*  
 
 ## Tema do Sistema  
-O **PetAgenda** é um sistema de agendamento de serviços para petshops, voltado para donos de animais e estabelecimentos veterinários. Ele foi criado para resolver o problema comum de desorganização no agendamento de banho, tosa e consultas, que hoje é feito manualmente ou por planilhas. O **PetAgenda** surge como uma ferramenta essencial para automatizar esses processos, reduzir falhas humanas e melhorar a experiência dos clientes.  
+O **PetAgenda** é um sistema de agendamento de serviços para petshops, voltado para donos de animais e estabelecimentos veterinários. Ele foi criado para resolver o problema comum de desorganização no agendamento de banho, tosa e consultas, que hoje é feito manualmente ou por planilhas. O **PetAgenda** surge como uma ferramenta essencial para automatizar esses processos, reduzir falhas humanas e melhorar a experiência dos clientes.
+  
+Este tema foi selecionado por abordar um desafio recorrente no setor de serviços, em geral: a gestão ineficiente de agendamentos.
 
 ## Descrição do Sistema  
 O **PetAgenda** oferece funcionalidades para **dois tipos de usuários**:  
