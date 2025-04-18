@@ -4,7 +4,7 @@
 
 1. **Agendamento por Clientes**  
    ![Agendamento](https://github.com/SamuelPatrickMeneses/PetAgenda/blob/main/.github/wiki/assets/image/Agendamento.drawio.svg)  
-   *Figura 1: Fluxo completo desde login até confirmação de horário*
+   *Figura 1: Fluxo des do login até confirmação de horário*
 
 2. **Upload de Imagens**  
    ![Upload](https://github.com/SamuelPatrickMeneses/PetAgenda/blob/main/.github/wiki/assets/image/Upload_de_Foto.drawio.svg)  
