@@ -1,31 +1,15 @@
 ## Vídeo explicativo (pendente)
 
-### Agendamento de Serviços  
-![DiagramaAgendamento](https://github.com/user-attachments/assets/DiagramaAgendamento.png)  
-*(Clique na imagem para ampliar)*  
+### Fluxos Principais
 
-Fluxo completo desde o login até a confirmação do agendamento, incluindo:  
-- Seleção obrigatória de pet cadastrado  
-- Verificação em tempo real de horários via AJAX  
-- Notificação automática ao administrador  
+1. **Agendamento por Clientes**  
+   ![Agendamento](https://github.com/SamuelPatrickMeneses/PetAgenda/blob/main/.github/wiki/assets/image/Agendamento.drawio.svg)  
+   *Figura 1: Fluxo completo desde login até confirmação de horário*
 
-### Upload de Fotos  
-![DiagramaUpload](https://github.com/user-attachments/assets/DiagramaUpload.png)  
-Validações críticas:  
-- Formato (apenas JPG/PNG)  
-- Tamanho máximo (2MB)  
-- Vinculação automática ao pet selecionado  
+2. **Upload de Imagens**  
+   ![Upload](https://github.com/SamuelPatrickMeneses/PetAgenda/blob/main/.github/wiki/assets/image/Upload_de_Foto.drawio.svg)  
+   *Figura 2: Processo de envio de fotos dos pets com validações*
 
-### Gestão Administrativa  
-![DiagramaAdmin](https://github.com/user-attachments/assets/DiagramaAdmin.png)  
-Inclui:  
-- Aprovação/cancelamento de agendamentos  
-- Relatórios de serviços mais solicitados  
-- Cadastro de novos serviços  
-
-### Tratamento de Erros  
-![DiagramaErros](https://github.com/user-attachments/assets/DiagramaErros.png)  
-Cenários cobertos:  
-- Tentativa de agendamento sem pet cadastrado  
-- Conflitos de horário  
-- Falhas no upload de imagens  
+3. **Geração de Relatórios**  
+   ![Relatório](https://github.com/SamuelPatrickMeneses/PetAgenda/blob/main/.github/wiki/assets/image/Gera%C3%A7%C3%A3o_de_Relat%C3%B3rio.drawio.svg)  
+   *Figura 3: Painel administrativo com filtros e exportação*
