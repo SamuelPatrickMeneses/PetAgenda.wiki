@@ -1,4 +1,6 @@
-## Vídeo explicativo (pendente)
+## Vídeo explicativo 
+[![Thumbnail do Vídeo](https://img.youtube.com/vi/XZvHnzEHePw/0.jpg)](https://www.youtube.com/watch?v=XZvHnzEHePw)  
+https://youtu.be/XZvHnzEHePw
 
 ### Fluxos Principais
 
