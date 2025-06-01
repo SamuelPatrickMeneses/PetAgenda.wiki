@@ -11,6 +11,9 @@ Implementação  do CRUD para a entidade `Pets`, incluindo:
 - Formulários dedicados para cada ação
 - Relação 1:N com `users` (tutor)
 
+## Video Esplicativo
+(pendente)
+
 ## 🌟 Destaques da Implementação
 - **Segurança**: Middleware de autenticação em todos endpoints
 - **UX**: Endpoints específicos para formulários
