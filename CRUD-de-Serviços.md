@@ -21,8 +21,8 @@ Implementação  do CRUD para a entidade `Pets`, incluindo:
 
 - Create: `POST /my/pets/create`
 - Read: `GET /my/pets` (com paginação)
-- Update: `POST /my/pets/update/{id}`
-- Delete: `POST /my/pets/delete/{id}` (soft delete)
+- Update: `PUT /my/pets/update/{id}`
+- Delete: `DELETE /my/pets/delete/{id}` (soft delete)
 - Validações customizadas
 
 ## 🛠️ Rotas Implementadas
@@ -32,5 +32,5 @@ Implementação  do CRUD para a entidade `Pets`, incluindo:
 | GET    | `/my/pets/new`             | Formulário de criação                  |
 | POST   | `/my/pets/create`          | Criação de novo pet                    |
 | GET    | `/my/pets/edit/{id}`       | Formulário de edição                   | 
-| POST   | `/my/pets/update/{id}`     | Atualização de pet                     | 
-| GET    | `/my/pets/delete/{id}`     | Soft delete (muda status para inactive)| 
+| PUT    | `/my/pets/update/{id}`     | Atualização de pet                     | 
+| DELET  | `/my/pets/delete/{id}`     | Soft delete (muda status para inactive)| 
