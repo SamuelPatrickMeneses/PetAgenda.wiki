@@ -12,7 +12,7 @@ Implementação  do CRUD para a entidade `Pets`, incluindo:
 - Relação 1:N com `users` (tutor)
 
 ## Video Esplicativo
-(pendente)
+(pendente)https://youtu.be/S1w6fn2JsYA
 
 ## 🌟 Destaques da Implementação
 - **Segurança**: Middleware de autenticação em todos endpoints
