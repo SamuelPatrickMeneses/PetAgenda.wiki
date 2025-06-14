@@ -1,7 +1,8 @@
 **Resolução da Issue**: #3 
 **Branch**: `@SamuelPatrickMeneses/3/feature/PetCRUD` → `main`  
-**Data de Entrega:** 31/05/2025  
+**Data de Entrega:** 14/06/2025  
 **PR:** [https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4](https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4)
+
 ## 📝 Descrição Técnica
 relação entre users e pets.
 
