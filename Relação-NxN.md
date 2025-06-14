@@ -1,7 +1,7 @@
 **Resolução da Issue**: #1
 **Branch**: `@SamuelPatrickMeneses/1/feature/authentication` → `main`  
 **Data de Entrega:** 14/06/2025  
-**PR:** [https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4](https://github.com/SamuelPatrickMeneses/PetAgenda/pull/2)
+**PR:** [https://github.com/SamuelPatrickMeneses/PetAgenda/pull/2](https://github.com/SamuelPatrickMeneses/PetAgenda/pull/2)
 
 ## Video Esplicativo
 (pendente)<!-- [![Thumbnail do Vídeo](https://img.youtube.com/vi/<video id>/0.jpg)](https://youtu.be/<video id>) -->
