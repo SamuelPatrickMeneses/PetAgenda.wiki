@@ -3,6 +3,9 @@
 **Data de Entrega:** 14/06/2025  
 **PR:** [https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4](https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4)
 
+## Video Esplicativo
+(pendente)<!-- [![Thumbnail do Vídeo](https://img.youtube.com/vi/<video id>/0.jpg)](https://youtu.be/<video id>) -->
+
 ## 📝 Descrição Técnica
 relação entre users e pets.
 
