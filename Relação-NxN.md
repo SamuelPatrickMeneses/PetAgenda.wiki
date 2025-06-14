@@ -1,13 +1,13 @@
-**Resolução da Issue**: #3 
-**Branch**: `@SamuelPatrickMeneses/3/feature/PetCRUD` → `main`  
+**Resolução da Issue**: #1
+**Branch**: `@SamuelPatrickMeneses/1/feature/authentication` → `main`  
 **Data de Entrega:** 14/06/2025  
-**PR:** [https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4](https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4)
+**PR:** [https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4](https://github.com/SamuelPatrickMeneses/PetAgenda/pull/2)
 
 ## Video Esplicativo
 (pendente)<!-- [![Thumbnail do Vídeo](https://img.youtube.com/vi/<video id>/0.jpg)](https://youtu.be/<video id>) -->
 
 ## 📝 Descrição Técnica
-relação entre users e pets.
+relação entre `users`, `user_rules` e `account_rules`.
 
 ### Definição das tabelas
 ```sql
@@ -20,22 +20,22 @@ CREATE TABLE `users` (
   `created_at` timestamp DEFAULT (now()),
   `updated_at` timestamp DEFAULT (now())
 );
-CREATE TABLE `pets` (
+CREATE TABLE `user_rules` (
   `id` int PRIMARY KEY AUTO_INCREMENT,
-  `user_id` int NOT NULL COMMENT 'Tutor',
-  `name` varchar(50) NOT NULL,
-  `specie` enum('cachorro','gato','ave','roedor','reptil','outro') NOT NULL,
-  `breed` varchar(50) COMMENT 'Raça (opcional)',
-  `description` text COMMENT 'Detalhes físicos/comportamentais',
-  `weight` decimal(5,2) COMMENT 'Em kg',
-  `birth_date` date,
-  `photo_url` varchar(255),
-  `active` boolean DEFAULT 1,
-  `created_at` timestamp DEFAULT (now()),
-  `updated_at` timestamp DEFAULT (now()),
-  FOREIGN KEY (user_id) REFERENCES users (id)
+  `rule_type` varchar(12) NOT NULL
+);
+
+DROP TABLE IF EXISTS `account_rules`;
+
+CREATE TABLE `account_rules` (
+  `user_id` int NOT NULL,
+  `rule_id` int NOT NULL,
+  PRIMARY KEY (user_id, rule_id),
+  FOREIGN KEY (user_id) REFERENCES users (id),
+  FOREIGN KEY (rule_id) REFERENCES user_rules (id)
 );
 ```
 ### Model classes
 - app/Models/User.php
-- app/Models/Pet.php
+- app/Models/UserRule.php
+- app/Models/Account_rules.php
