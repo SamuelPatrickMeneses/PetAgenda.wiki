@@ -4,7 +4,7 @@
 **PR:** [https://github.com/SamuelPatrickMeneses/PetAgenda/pull/2](https://github.com/SamuelPatrickMeneses/PetAgenda/pull/2)
 
 ## Video Esplicativo
-(pendente)<!-- [![Thumbnail do Vídeo](https://img.youtube.com/vi/<video id>/0.jpg)](https://youtu.be/<video id>) -->
+[![Thumbnail do Vídeo](https://img.youtube.com/vi/Ccfhg9E20h8/0.jpg)](https://youtu.be/Ccfhg9E20h8)
 
 ## 📝 Descrição Técnica
 relação entre `users`, `user_rules` e `account_rules`.
