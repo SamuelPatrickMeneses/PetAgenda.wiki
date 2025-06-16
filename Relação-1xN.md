@@ -4,7 +4,7 @@
 **PR:** [https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4](https://github.com/SamuelPatrickMeneses/PetAgenda/pull/4)
 
 ## Video Esplicativo
-[![Thumbnail do Vídeo](https://img.youtube.com/vi/MRZrZV45v0c/0.jpg)](https://youtu.be/MRZrZV45v0c)
+[![Thumbnail do Vídeo](https://img.youtube.com/vi/Ccfhg9E20h8/0.jpg)](https://youtu.be/Ccfhg9E20h8)
 
 ## 📝 Descrição Técnica
 relação entre users e pets.
