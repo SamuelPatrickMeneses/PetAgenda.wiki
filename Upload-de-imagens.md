@@ -1,8 +1,8 @@
 **Issue**: #7
 **Pull Quest**:[@SamuelPatrickMeneses/7/feature/imageUpload](https://github.com/SamuelPatrickMeneses/PetAgenda/pull/8)
 ## Video Esplicativo
-(pendente)<!--[![Thumbnail do Vídeo](https://img.youtube.com/vi/Ccfhg9E20h8/0.jpg)](https://youtu.be/Ccfhg9E20h8)-->
-
+[![Thumbnail do Vídeo](https://img.youtube.com/vi/i7ZL1b6D_a8/0.jpg)](https://youtu.be/i7ZL1b6D_a8)
+https://youtu.be/
 ## 📝 Descrição Técnica
 Implementação do sistema de upload de imagens para pets com:
 - Validação de tipo e tamanho (max 2MB)
